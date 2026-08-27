@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug STM32 (ST-LINK)",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype":"stlink",
+            "serverpath": "C:/ST/STM32CubeCLT_1.22.0/STLink-gdb-server/bin/ST-LINK_gdbserver.exe",
+            "executable": "${workspaceFolder}/build/Debug/${workspaceFolderBasename}.elf",
+            "searchDir": [],
+            "configFiles": [
+                "interface/stlink.cfg",
+                "target/stm32g4x.cfg"
+            ],
+            "runToEntryPoint": "main",
+            "liveWatch": {
+              "enabled": true,
+              "samplesPerSecond": 4
+    },
+            "showDevDebugOutput": "none"
+        }
+    ]
+}
